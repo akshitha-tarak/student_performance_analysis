@@ -23,14 +23,13 @@
    - **Pandas** for data manipulation
    - **NumPy** for numerical operations
    - **Matplotlib** for visualization
-   - **Seaborn** for statistical visualization
 
 5. **Analysis Steps:**
    - Data loading and initial inspection  
    - **Data cleaning and preprocessing**  
    - Checking for missing values and correct data types  
    - Performing **Exploratory Data Analysis (EDA)**  
-   - Creating visualizations such as histograms, box plots, count plots, and correlation heatmaps  
+   - Creating visualizations such as histograms, bar graphs,pie charts. 
 
 6. **Key Insights:**
    - Students who completed the **test preparation course** tend to perform better.
